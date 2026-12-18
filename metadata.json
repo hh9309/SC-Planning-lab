@@ -1,0 +1,8 @@
+{
+  "name": "Supply Chain Planning Studio",
+  "description": "供应链综合计划交互式实验与智能决策平台：融合产销协同（S&OP）、产能与库存平衡、线性规划求解、多情景仿真与AI智能诊断的11模块实验台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
